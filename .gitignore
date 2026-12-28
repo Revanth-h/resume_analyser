@@ -16,6 +16,10 @@ __pycache__/
 .mysql_data/
 .mysqldata/
 .mysqldb/
+*.mv.db
+*.lock.db
+backend/data/
+data/
 db_output.json
 latest_analysis.json
 latest_resume.json
