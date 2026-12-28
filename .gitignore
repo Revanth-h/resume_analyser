@@ -1,0 +1,35 @@
+node_modules/
+*/node_modules/
+frontend/build/
+
+# Java
+backend/target/
+backend/.m2/
+
+# Python
+ai-engine/venv/
+__pycache__/
+*.py[cod]
+
+# Local databases and generated data
+.dbdata/
+.mysql_data/
+.mysqldata/
+.mysqldb/
+db_output.json
+latest_analysis.json
+latest_resume.json
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs and uploads
+*.log
+ai-engine/uploads/*
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/*.local

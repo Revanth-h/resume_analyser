@@ -1,0 +1,17 @@
+{
+  "name": "resume_analyser",
+  "version": "1.0.0",
+  "description": "Full-stack application with React frontend, Spring Boot backend, and Python AI engine.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "form-data": "^4.0.6",
+    "mysql2": "^3.23.2",
+    "node-fetch": "^3.3.2"
+  }
+}
